@@ -17,17 +17,13 @@ It is deterministic — no extra LLM call, no session rewriting, no network. The
 
 ## Install
 
-From npm (prebuilt, no build authorization needed):
+From GitHub (source install — this plugin is plain JavaScript with no build step):
 
 ```bash
-dsh plugin --profile web add dsh-token-saver
+dsh plugin --profile web add github:965555/dsh-token-saver
 ```
 
-From GitHub (source install):
-
-```bash
-dsh plugin --profile web add github:<you>/dsh-token-saver
-```
+If you use a different profile name, replace `web` with your profile (e.g. `desktop`).
 
 > GitHub installs fetch **source**, not build artifacts. This plugin is plain JavaScript with no build step, so there is no `prepare` script to authorize — but always review the code before trusting a source install, and pin a commit with `#<sha>` for production.
 
